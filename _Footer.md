@@ -10,5 +10,5 @@
 
 官方QQ群：
 
-<img width="150" height="200" src="https://camo.githubusercontent.com/dfe1b73ba956feabca40e355ce95fc70ef79fae1/68747470733a2f2f646964692e6769746875622e696f2f6368616d656c656f6e2f646f632f6173736574732f71722d71712e6a706567"/>
+<img width="150" height="200" src="https://cmljs.org/doc/assets/qr-qq.jpeg"/>
 
