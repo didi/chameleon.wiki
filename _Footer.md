@@ -6,7 +6,7 @@
 
 官方微信群：
 
-<img width="150" height="200" src="https://CMLJS.org/doc/assets/weixin_qr.jpg"/>
+<img width="150" height="200" src="https://CMLJS.org/doc/assets/wx-qr-code.png"/>
 
 官方QQ群：
 
