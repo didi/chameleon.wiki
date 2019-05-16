@@ -10,5 +10,6 @@
 
 ### 0.3.0计划开发的功能为：
 - css，js全局补全
+- API补全
 - linter
 - format等
