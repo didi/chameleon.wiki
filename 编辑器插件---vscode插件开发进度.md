@@ -13,7 +13,5 @@
 
 alpha测试中功能：
 - linter
-
-开发中：
 - API补全
 - format等
