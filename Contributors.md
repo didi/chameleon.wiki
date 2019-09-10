@@ -40,8 +40,8 @@
 38 | 梁睦雨 | 效能平台 | 负责cml 埋点组件
 39 | 陈磊 | 快应用官方团队 | 参与 CML for 快应用
 40 | 李恒 | 快应用官方团队 | 参与 CML for 快应用
-63 | Jeany | 芒果TV | 参与贡献 CML for 头条小程序api
-64 | 怀虚 | 阿里影业 | 参与贡献 CMLv for 头条小程序runtime、ui
+41 | Jeany | 芒果TV | 参与贡献 CML for 头条小程序api
+42 | 怀虚 | 阿里影业 | 参与贡献 CMLv for 头条小程序runtime、ui
 
 
 
