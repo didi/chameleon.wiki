@@ -3,7 +3,7 @@
 | 张楠 | CML 负责人
 | 许国栋  | 负责脚手架、运行时框架、数据管理
 | 王梦君  | 负责编译、mvvm+协议、demo、文档
-| 龚磊  | 负责chameleon-loader、light-ui
+| 李延峰  | 负责chameleon-loader
 | 朱亚亭  | 负责内置组件、扩展组件库、运营推广、官网
 | 朱智恒  | 负责内置api库、端bridge、CML playground
 | 伍慧  | 负责CML编辑器插件
@@ -24,6 +24,7 @@
 | 张喆睿  | 负责CML官网交互
 | 傅铮  | 普惠技术泛前端团队负责人
 | 骆彬彬  | 参与贡献 CML for 头条小程序内置组件库、ts扩展
+| 陈名扬  | 参与贡献 CML 周边工具链
 | 易翔  | 负责CML for Dokit
 | 杨军晖  | 负责并行编译
 | 阮榕城  | 负责 CML支持Typescript
