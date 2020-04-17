@@ -32,6 +32,7 @@
 | 曹恩泽  | 负责 c-design
 | 刘汉伟  | 参与 c-design
 | 丁迁迁  | 参与 c-design
+| 黄坤灿  | 参与贡献 CML for Android 能力
 | 荣景超  | 参与贡献 CML for 头条小程序编译、mixins
 | 陈晨  | 参与贡献 CML for 快应用组件库
 | 张丹枫  | 参与CML for nativejs
